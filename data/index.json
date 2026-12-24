@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T15:19:59.370125+00:00",
+  "updated": "2026-12-24T15:21:29.223936+00:00",
   "boards_scraped": 48018,
-  "boards_ok": 39993,
-  "boards_failed": 8025,
-  "jobs": 733090,
+  "boards_ok": 40604,
+  "boards_failed": 7414,
+  "jobs": 741960,
   "shards": [
     "0",
     "1",
